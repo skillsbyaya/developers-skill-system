@@ -10,7 +10,7 @@ Read the complete authoritative outcome and acceptance plus only the relevant re
 
 ## Use specialists only for readiness-changing uncertainty
 
-Consult a specialist only when an unresolved question is material, is not settled by authoritative sources or established project conventions, falls outside routine engineering mechanics or needs genuinely fresh expertise, and its answer could change acceptance, constraints, change boundaries, packets, verification, or whether the story is ready. Do not consult for a fixed choice, a familiar local and reversible implementation detail, an existing pattern that already answers the question, taste-only feedback, or generic reassurance.
+Consult a specialist only when an unresolved question is material, is not settled by a source or convention designed for the people who use the thing (a model carried over from an older system or written for another kind of user settles nothing: ask what the thing is for them), falls outside routine engineering mechanics or needs genuinely fresh expertise, and its answer could change acceptance, constraints, change boundaries, packets, verification, or whether the story is ready. Do not consult for a fixed choice, a familiar local and reversible implementation detail, an existing pattern that already answers the question, taste-only feedback, or generic reassurance.
 
 Route the unresolved question to its actual owner:
 
