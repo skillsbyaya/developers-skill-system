@@ -16,7 +16,7 @@ Anything else is an explanation, and is designed out before the screen is specif
 
 Work in this order, and stop at the first step that settles it:
 
-1. **What would the user not know without it, and could anything go wrong that they cannot see and undo?** If nothing, there is nothing to write. Reassurance (“Safe to run again”), how the product works, what the page is for, what its visible controls do, and why a control is missing are all of this kind.
+1. **What would the user do wrong without it that they cannot see and undo?** If nothing, there is nothing to write, however true or useful the line is. Reassurance (“Safe to run again”), how the product works, what the page is for, what its visible controls do, and why a control is missing are all of this kind.
 2. **Make the design say it.** Rename the thing. Show the fact as a value or a badge. Put the count on the button. Make the choice an option that names its own outcome. Add the unit to the field. Let a preview list what it will leave alone. Change the order of the page so what needs attention comes first.
 3. **Only if no design carries it, write one line,** in its shortest form, where the decision is made, and tell the user which line you kept and what it prevents.
 
