@@ -22,7 +22,7 @@ Cover only decisions needed for this scope:
 2. **Experience intent:** core action, desired progress, emotional or trust goal, success signals, and principles that resolve likely trade-offs.
 3. **Information architecture:** content hierarchy, navigation, entry points, orientation, progressive disclosure, and cross-journey consistency.
 4. **Journeys and flows:** initiation, decisions, feedback, completion, interruption, abandonment, failure, recovery, permissions, and return.
-5. **Interaction and copy:** controls, system feedback, focus and keyboard behaviour, motion intent, labels, instructions, confirmations, empty states, and errors. Every string passes [Interface copy](../references/interface-copy.md) before it is written down; implementation copies it exactly.
+5. **Interaction and copy:** controls, system feedback, focus and keyboard behaviour, motion intent, labels, confirmations, empty states, and errors. Every string passes [Interface copy](../references/interface-copy.md) before it is written down; implementation copies it exactly.
 6. **States and boundaries:** loading, empty, partial, stale, offline or degraded, error, success, disabled, permission, destructive, and recovery states that are reachable for this product.
 7. **Responsive and inclusive behaviour:** how priority, layout, navigation, input, density, and feedback adapt across supported contexts; assistive technology, reduced motion, colour use, readable hierarchy, focus, and target requirements.
 
@@ -35,7 +35,7 @@ Before specifying a new control, name the progress the user is trying to make an
 Look for the simplest coherent shift that improves the surrounding journey:
 
 1. **Remove:** eliminate a decision, mode, repeated input, explanation, or state that does not contribute to the user's outcome.
-2. **Reassign:** let the system retain, derive, validate, prefill, group, or automate work when it can do so reliably. Show material assumptions and make them easy to inspect and correct.
+2. **Reassign:** let the system retain, derive, validate, prefill, group, or automate work when it can do so reliably. Show what it decided as a value that is easy to inspect and correct.
 3. **Resequence:** put information and action at the moment and place they become relevant; preserve context rather than sending users elsewhere to complete a small dependency.
 4. **Match the mental model:** use the user's objects, vocabulary, and natural order so intent maps directly to action and visible outcome without translation into system structure.
 5. **Reveal progressively:** keep the common path calm while making advanced capability discoverable and exceptional complexity available when it becomes relevant.
