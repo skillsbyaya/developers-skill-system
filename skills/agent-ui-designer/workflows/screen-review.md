@@ -25,4 +25,4 @@ This workflow changes the screen, not the design documents. Do not add what you 
 
 ## Finish
 
-Show the user the whole page at once, pictures and a short account of what it does in the same message. A comment they make about this page is about this page; ask once if it is unclear whether they mean it for every screen.
+Show the user the whole page at once, pictures and a short account of what it does in the same message, unless they have already approved pictures of it: then show only what differs from what they approved, or say in one line that it matches. Pictures are shown once, before the work lands; the report after landing has none. A comment they make about this page is about this page; ask once if it is unclear whether they mean it for every screen.
