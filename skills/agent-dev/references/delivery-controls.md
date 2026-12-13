@@ -43,7 +43,7 @@ Keep the diff cohesive: no speculative extension points, duplicated helpers, one
 
 For changed behaviour, establish the smallest failing or observable check first when practical, and cover acceptance conditions, meaningful edge cases and error paths without weakening trustworthy tests.
 
-Choose checks by what the change can break, not by what is named after it. Run narrow tests first, then affected lint, type or build checks; broader regression only when shared contracts, subsystem boundaries or risk justify it, and integrated regression at the delivery batch boundary. What a change can break includes:
+Choose checks by what the change can break, not by what is named after it: the tests that cover the changed code, then affected lint, type or build checks. Broader and integrated regression runs where the project's own rules place it (a merge gate, a scheduled run), not as a session's own step. What a change can break includes:
 
 - the project's sweep and inventory checks for the change's kind (catalogues, privilege floors, page or route lists, budgets), which no name or import links to the change;
 - the cost of a request-time read (a page render, an API handler, a database function a page calls): independent awaits run together, one render asks each question once, a helper on a per-row path is measured by counting its calls, and the project's latency or round-trip budget is a check like any other.
@@ -60,7 +60,7 @@ When evidence proves the implementation plan wrong, classify before editing its 
 
 - **Routine:** bounded, reversible, isolated, non-critical, with reliable affected checks. Implementation evidence may be enough.
 - **Material:** shared behaviour, a meaningful user journey, moderate blast radius, incomplete evidence, weak rollback, or acceptance uncertainty. Select one assurance method that resolves the uncertainty.
-- **Critical:** authentication or authorisation, tenant isolation, sensitive data, money, destructive behaviour, migrations or data loss, concurrency or consistency, production rollout, safety, legal or compliance exposure. Require fresh independent specialist evidence, current critical-path checks, and an explicit residual-risk decision.
+- **Critical:** authentication or authorisation, tenant isolation, sensitive data, money, destructive behaviour, migrations or data loss, concurrency or consistency, production rollout, safety, legal or compliance exposure. Require fresh independent specialist evidence, the targeted checks for the critical path, and an explicit residual-risk decision.
 
 When unsure, keep the higher class until evidence resolves it. Route a generic assurance choice, including ordinary code review, through `check-work`; do not invoke the bundled `code-review` or `simplify` skills unless the user names one. Use a direct specialist for an already-clear testing, security, privacy, database, legal, or compliance question. A fix invalidates assurance for its surface until its checks or review are fresh.
 
