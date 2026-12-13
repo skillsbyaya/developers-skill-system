@@ -68,7 +68,7 @@ Keep one compact completion-assurance note in the story or package (or in the fi
 
 A recorded manual or unavailable check is bookkeeping, not an automatic workflow: keep the observation, why current evidence cannot establish it, its scope or revision, and when it could affect acceptance. Use `check-work` evidence disposition only when the item's disposition is unclear.
 
-For a completed change with observable experience, copy, interaction, accessibility use, or a manual journey, select `check-work` human preview when direct observation could change acceptance and a running candidate is available, reusing current evidence and including only unresolved observations. If preview would add little, state the reason and recommend no independent review. When the user has a standing preference for proportionate human preview, run it before landing and incorporate accepted results; this does not authorise an independent technical review.
+For a completed change with observable experience, copy, interaction, accessibility use, or a manual journey, select `check-work` human preview when direct observation could change acceptance and a running candidate is available, reusing current evidence and including only unresolved observations. Pictures or a mock the user has already approved are that preview: show only what differs from them. If preview would add little, state the reason and recommend no independent review. When the user has a standing preference for proportionate human preview, run it before landing and incorporate accepted results; this does not authorise an independent technical review.
 
 ## Reconcile state and completion
 
@@ -84,7 +84,7 @@ Complete the story across its existing records: write its final state and accept
 
 A human check is asked now or not at all. At completion, accept what your own evidence establishes and ask the user, in one batch, only what needs their judgement, eyes or access; their answers are the evidence. A look planned for a later walkthrough or release never holds the story open: mark it `done`, put the look on that walkthrough's list, and anything it finds becomes new backlog work. Implementation readiness never completes an item. Keep the record current with the code and checkpoint them together, as [packet coordination](packet-coordination.md) directs. Describe implemented behaviour, lifecycle state, and next work; never claim a commit, push, merge or deployment that has not happened, and do not duplicate Git's merge metadata in the record.
 
-After a landing, verify any required external outcome at the existing authority boundary. A matching observation needs no record rewrite; a differing one is recorded and its correction becomes the exact next boundary.
+After a landing, verify any required external outcome at the existing authority boundary. A matching observation needs no record rewrite and is reported in a line, never re-shown; a differing one is recorded and its correction becomes the exact next boundary.
 
 Update authoritative project context only when delivery confirms a durable, almost-always-needed pattern or hazard; keep story progress, review history and copied next actions out of it.
 
