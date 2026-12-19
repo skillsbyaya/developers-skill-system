@@ -41,7 +41,7 @@ For a reconciliation-heavy, new-UX/UI-pattern, or multi-slice change, prepare th
 
 ## A red check
 
-Read the failure before anything else and name its class: a defect in the code, a test that is wrong or should not exist, or the environment (a stalled runner, a service that did not start). Fix the code, or fix or delete the test, asking first whether the rule that produced the test is itself sound and bringing in `agent-test-architect` only after that. Rerun only for a named environmental cause, once, and say so. Never rerun to see whether it passes.
+Read the failure before anything else and name its class: a defect in the code, a test that is wrong or should not exist, or the environment (a stalled runner, a service that did not start). Fix the code, or fix or delete the test, asking first whether the rule that produced the test is itself sound and bringing in `agent-test-architect` only after that. A test that failed because a value changed is repaired by making it read the value, never by typing the new one in, which only moves the failure to the next change. Rerun only for a named environmental cause, once, and say so. Never rerun to see whether it passes.
 
 ## Read and return only useful context
 
